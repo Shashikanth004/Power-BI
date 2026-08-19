@@ -1,4 +1,4 @@
-# Power BI ⚡
+# Pulse BI ⚡
 
 > **Conversational AI for Instant Business Intelligence Dashboards**
 
